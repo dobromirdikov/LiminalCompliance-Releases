@@ -4,7 +4,7 @@
 
 ![The title screen, with someone peering around a corner](images/lobby.png)
 
-**[Download the Windows installer](https://github.com/dobromirdikov/LiminalCompliance-Releases/releases/latest/download/LiminalCompliance-Setup.exe)** · [Release notes](https://github.com/dobromirdikov/LiminalCompliance-Releases/releases)
+**[Windows setup](https://github.com/dobromirdikov/LiminalCompliance-Releases/releases/latest/download/LiminalCompliance-Setup.exe)** · **[Linux AppImage](https://github.com/dobromirdikov/LiminalCompliance-Releases/releases/latest/download/LiminalCompliance-Setup.AppImage)** · **[Mac launcher](https://github.com/dobromirdikov/LiminalCompliance-Releases/releases/latest/download/LiminalCompliance-Setup-macOS.zip)** · [Release notes](https://github.com/dobromirdikov/LiminalCompliance-Releases/releases)
 
 The carpet is damp. The lights are humming. A voice has opinions about which way you should go.
 
@@ -16,11 +16,13 @@ Explore six procedurally assembled levels of the Backrooms. Meet the residents, 
 
 ## Getting started
 
-1. Download **LiminalCompliance-Setup.exe** on a 64-bit Windows PC.
-2. Run the signed installer. It downloads the full game, so keep your connection open during setup.
-3. Launch **Liminal Compliance** from the Start menu. Headphones are recommended.
+Choose the small download for your computer. The first launch downloads about 1 GB of game files. Keep 5 GB free for installation and future updates.
 
-The game is free. You can play offline after installation. No account is required.
+- **Windows x64**  Run the signed setup file, then launch Liminal Compliance from the Start menu. If you already installed 0.6.0, just open it normally.
+- **Linux x86-64**  Allow the AppImage to run as a program and open it. It installs the game for your user and adds it to the applications menu. If your system lacks FUSE, run `./LiminalCompliance-Setup.AppImage --appimage-extract-and-run` from the download folder. A portable Linux ZIP is also available on the release page.
+- **macOS 13 or later, Apple silicon and Intel**  Unzip the Mac launcher, move Liminal Compliance to Applications, then open it. This free playtest is ad-hoc signed and has no Apple notarization. Gatekeeper may block the first launch. If you trust the download, follow [Apple’s instructions for opening a trusted app](https://support.apple.com/en-us/102445).
+
+The game is free. You can play offline after installation. No account is required. Headphones are recommended.
 
 ## Controls
 
@@ -37,7 +39,9 @@ The game is free. You can play offline after installation. No account is require
 
 The launcher checks for updates before starting the game. In **Settings → Updates** you can switch automatic checks off, check manually, read release notes or repair damaged files. If you request an update during play, you choose when to restart.
 
-To uninstall, open **Installed apps** in Windows Settings. Your preferences and collection are kept separately.
+Use the launcher for updates. Portable copies run independently.
+
+To uninstall, use **Installed apps** on Windows. On Linux, remove the AppImage, the `LiminalCompliance` folder and `applications/LiminalCompliance.desktop` under your data directory (normally `~/.local/share`). On Mac, remove the launcher and `~/Library/Application Support/LiminalCompliance`. Preferences and collectibles are stored separately.
 
 ## Playtest feedback
 
